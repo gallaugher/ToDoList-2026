@@ -8,11 +8,12 @@
 import SwiftUI
 
 struct ToDoListView: View {
-    @State private var toDos = ["Learn Swift",
-                                "Build Apps",
-                                "Change the World",
-                                "Bring the Awesome",
-                                "Take a Vacation"]
+    let toDos = ["Learn Swift",
+                 "Build Apps",
+                 "Change the World",
+                 "Bring the Awesome",
+                 "Take a Vacation"]
+    
     var body: some View {
         NavigationStack {
             List {
@@ -22,7 +23,6 @@ struct ToDoListView: View {
                     } label: {
                         Text(toDo)
                     }
-
                 }
             }
             .navigationTitle("To Do List:")
